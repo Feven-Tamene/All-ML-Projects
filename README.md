@@ -4,7 +4,7 @@
 Author Feven Tamene UGR/9745/16
 
 GitHub Repository Links
-Below are the links to my five Machine Learning Lab projects i push befor:
+Below are the links to my five Machine Learning Lab projects i push before:
 
 1. Machine Learning Lab 1
 https://github.com/Feven-Tamene/Machine-Learning-lab
